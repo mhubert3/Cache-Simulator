@@ -34,6 +34,6 @@ The design includes in-depth verification against real-world memory access trace
 * `results.csv` - Empirical data gathered from trace simulations.
 
 ## Technologies & Tools
-* **Programming Language:** C++
+* **Programming Language:** C / C++
 * **Concepts:** Memory Hierarchy, Associativity, LRU/FIFO Eviction, Write-back/Write-allocate policies.
 * **Environment:** Tested and compiled on x86 Linux servers (University environments). 
